@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!# Hi, I'm Ridhisha Tyagi 👋
+## Hi, I'm Ridhisha Tyagi 👋
 
 ### AI-First Frontend Developer | Product Builder
 
@@ -57,19 +55,3 @@ I focus on product outcomes, implementation quality and making ideas usable.
 - **Email:** hello@ridhisha.in
 - **GitHub:** https://github.com/ridhisha-tyagi
 
----
-
-*Building ideas into working products, one iteration at a time.*--
-**ridhisha-tyagi/ridhisha-tyagi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
